@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mixademy SoundLab Pro — Valós idejű Akusztikai és Audio Spektrumanalizátor</title>
+    <meta name="description" content="Professzionális valós idejű RTA spektrumanalizátor, 2D spektrogram, szobaakusztikai mérő és élő zenefelismerő rendszer Windowsra.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- LEBEGŐ HÁTTÉR BLOBOK (Megegyezik a szoftver vizuális világával) -->
+    <div class="bg-blobs">
+        <div class="blob pink"></div>
+        <div class="blob blue"></div>
+        <div class="blob purple"></div>
+        <div class="blob turquoise"></div>
+    </div>
+
+    <div class="page-wrapper">
+        <!-- FELSŐ NAVIGÁCIÓS SÁV -->
+        <nav class="navbar glass-panel">
+            <div class="nav-brand">
+                <div class="brand-badge">MX</div>
+                <div>
+                    <span class="brand-name">MIXADEMY SOUNDLAB PRO</span>
+                    <span class="brand-domain">soundlab.mixademy.hu</span>
+                </div>
+            </div>
+
+            <div class="nav-links">
+                <a href="#features">Funkciók</a>
+                <a href="#preview">Felület</a>
+                <a href="#specs">Rendszerigény</a>
+                <a href="#download" class="nav-cta">Letöltés</a>
+            </div>
+        </nav>
+
+        <!-- HERO SZEKCIÓ -->
+        <header class="hero-section">
+            <div class="hero-content">
+                <div class="status-pill">
+                    <span class="status-dot"></span>
+                    <span>v2.4 Portable Release • Windows 10 / 11 (64-bit)</span>
+                </div>
+                <h1>Precíziós Hang- és Akusztikai Elemzés <span class="gradient-text">Valós Időben.</span></h1>
+                <p class="hero-subtitle">
+                    A <strong>Mixademy SoundLab Pro</strong> egy stúdió- és rendezvénytechnikai környezetre tervezett, alacsony késleltetésű audio spektrumanalizátor, szobaakusztikai mérőműszer és intelligens zenefelismerő rendszer — egyetlen hordozható alkalmazásban.
+                </p>
+
+                <div class="hero-actions">
+                    <a href="#download" class="btn-primary">
+                        <span class="btn-icon">⬇</span>
+                        <span>LETÖLTÉS WINDOWSRA (.EXE)</span>
+                    </a>
+                    <a href="#features" class="btn-secondary">Funkciók megtekintése</a>
+                </div>
+
+                <!-- ÉLŐ MINI TELEMETRIA SÁV -->
+                <div class="mini-telemetry glass-panel">
+                    <div class="tele-item">
+                        <span class="tele-label">MINTAVÉTEL</span>
+                        <span class="tele-val">48 kHz / 32-bit Float</span>
+                    </div>
+                    <div class="tele-divider"></div>
+                    <div class="tele-item">
+                        <span class="tele-label">FFT FELBONTÁS</span>
+                        <span class="tele-val">4096-point Hanning</span>
+                    </div>
+                    <div class="tele-divider"></div>
+                    <div class="tele-item">
+                        <span class="tele-label">RENDSZERHANG</span>
+                        <span class="tele-val highlight-green">WASAPI Loopback</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- SZOFTVER KÉPERNYŐKÉP KERET (snd.png) -->
+            <div class="hero-preview" id="preview">
+                <div class="preview-window glass-panel">
+                    <div class="window-topbar">
+                        <div class="window-dots">
+                            <span class="dot red"></span>
+                            <span class="dot yellow"></span>
+                            <span class="dot green"></span>
+                        </div>
+                        <span class="window-title">Mixademy SoundLab Pro — Live Acoustic &amp; Audio Analyzer</span>
+                        <div class="mini-leds" id="hero-leds">
+                            <span></span><span></span><span></span><span></span><span></span><span></span>
+                        </div>
+                    </div>
+
+                    <div class="screenshot-container">
+                        <!-- IDE KERÜL AZ snd.png KÉP -->
+                        <img src="snd.png" alt="Mixademy SoundLab Pro felhasználói felület" class="software-screenshot" id="software-img" onerror="this.style.display='none'; document.getElementById('img-placeholder').style.display='flex';">
+                        
+                        <div id="img-placeholder" class="screenshot-placeholder" style="display: none;">
+                            <div class="placeholder-icon">📊</div>
+                            <strong>snd.png helye</strong>
+                            <span>Másold az <code>snd.png</code> képfájlt a weboldal mellé a szoftver előnézetéhez.</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </header>
+
+        <!-- MIRŐL SZÓL / FUNKCIÓK SZEKCIÓ -->
+        <section id="features" class="features-section">
+            <div class="section-header">
+                <span class="section-tag">MIT TUD A SZOFTVER?</span>
+                <h2>Teljes körű diagnosztika DJ-knek, hangmérnököknek és akusztikusoknak</h2>
+                <p>Minden lényeges mérőeszköz egyetlen átlátható, hardveresen gyorsított felületen.</p>
+            </div>
+
+            <div class="features-grid">
+                <div class="feature-card glass-panel">
+                    <div class="f-icon blue-glow">📈</div>
+                    <h3>Valós idejű RTA Spektrumanalizátor</h3>
+                    <p>20 Hz-től 20 kHz-ig terjedő nagy felbontású frekvenciaanalízis logaritmikus és lineáris skálával, Peak Hold csúcstartással, pillanatfelvétel (Snapshot) összehasonlítással és interaktív kurzor-telemetriával.</p>
+                </div>
+
+                <div class="feature-card glass-panel">
+                    <div class="f-icon purple-glow">🔥</div>
+                    <h3>2D Spektrogram &amp; Collision Map</h3>
+                    <p>Inferno hőtérképes idő-frekvencia spektrogram, valós idejű oszcilloszkóp, valamint frekvencia-ütközés (Frequency Collision &amp; Masking) detektor a túlterhelt sávok azonnali kiszűréséhez.</p>
+                </div>
+
+                <div class="feature-card glass-panel">
+                    <div class="f-icon green-glow">🎛️</div>
+                    <h3>Szobaakusztikai Mérés &amp; Zajgenerátor</h3>
+                    <p>Beépített Pink Noise (1/f) és White Noise jelgenerátor, valamint automatikus 5 másodperces akusztikai teremmérés, amely kiszámítja a helyiség rezonanciáit, beszakadásait és a becsült <strong>RT60</strong> utózengési időt.</p>
+                </div>
+
+                <div class="feature-card glass-panel">
+                    <div class="f-icon pink-glow">🔊</div>
+                    <h3>WASAPI Loopback &amp; Sztereó Telemetria</h3>
+                    <p>Közvetlen rendszerhang-figyelés külső kábelezés nélkül, továbbá mikrofonbemenetek kezelése. Valós idejű Peak/RMS mérés, fáziskorreláció, sztereó balansz, LUFS, SPL és domináns hangjegy-kijelzés.</p>
+                </div>
+
+                <div class="feature-card glass-panel">
+                    <div class="f-icon blue-glow">🎵</div>
+                    <h3>Élő Zenefelismerés &amp; 24 órás Napló</h3>
+                    <p>Háttérben futó automatikus zenefelismerő motor (10 másodperces ciklusokkal), amely azonnal megjeleníti az éppen szóló track címét, előadóját, borítóképét, és 24 óráig visszamenőleg naplózza a lejátszott zenéket.</p>
+                </div>
+
+                <div class="feature-card glass-panel">
+                    <div class="f-icon purple-glow">🔐</div>
+                    <h3>Hardverkulcsos Védelem &amp; Portable Mód</h3>
+                    <p>Telepítést nem igénylő, egyfájlos futtatható architektúra. A jogosulatlan használat ellen titkosított USB hardverkulcsos (<code>MIXADEMY-AD</code>) hitelesítés védi az alkalmazást.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- RENDSZERKÖVETELMÉNYEK ÉS LETÖLTÉS SZEKCIÓ -->
+        <section id="download" class="download-section">
+            <div class="download-card glass-panel">
+                <div class="dl-info" id="specs">
+                    <span class="section-tag">HIVATALOS KIADÁS</span>
+                    <h2>Mixademy SoundLab Pro letöltése</h2>
+                    <p>Töltsd le a legfrissebb hordozható (Portable) verziót. Nincs szükség telepítőre — csak indítsd el, csatlakoztasd a hardverkulcsot, és már indulhat is a mérés.</p>
+
+                    <div class="specs-list">
+                        <div class="spec-row">
+                            <span class="spec-key">Operációs rendszer:</span>
+                            <span class="spec-val">Windows 10 / Windows 11 (64-bit)</span>
+                        </div>
+                        <div class="spec-row">
+                            <span class="spec-key">Formátum:</span>
+                            <span class="spec-val">Standalone Portable (.exe)</span>
+                        </div>
+                        <div class="spec-row">
+                            <span class="spec-key">Audio illesztő:</span>
+                            <span class="spec-val">WASAPI / DirectSound / MME</span>
+                        </div>
+                        <div class="spec-row">
+                            <span class="spec-key">Hitelesítés:</span>
+                            <span class="spec-val">MIXADEMY-AD USB Key vagy Admin Override</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="dl-action-box">
+                    <div class="file-badge">
+                        <span class="file-ext">EXE</span>
+                        <div class="file-meta">
+                            <strong>Mixademy_SoundLab_Pro.zip</strong>
+                            <span>Verzió: 2.4.0 • Windows x64</span>
+                        </div>
+                    </div>
+
+                    <a href="weboldal/Mixademy_SoundLab_Pro.zip" download="Mixademy_SoundLab_Pro.zip" id="btn-download-exe" class="btn-download">
+                        <span>⬇ KÖZVETLEN LETÖLTÉS</span>
+                    </a>
+
+                    <p class="dl-note" id="dl-feedback">
+                        A letöltés elindításához kattints a fenti gombra.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- LÁBLÉC -->
+        <footer class="footer">
+            <div>© 2026 <strong>Mixademy</strong> (mixademy.hu) — Minden jog fenntartva.</div>
+            <div class="footer-links">
+                <a href="https://mixademy.hu" target="_blank" rel="noopener">mixademy.hu</a>
+                <span>•</span>
+                <span>soundlab.mixademy.hu</span>
+            </div>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
